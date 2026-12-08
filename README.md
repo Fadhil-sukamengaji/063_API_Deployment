@@ -18,3 +18,33 @@ put
 
 delete
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/5da837db-8bb8-4cb0-a1ea-503039e2c705" />
+
+
+
+DEPLOYMENT
+
+register
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/cfe3440b-4e0a-4110-a436-c247642a452e" />
+
+login
+<img width="1920" height="1200" alt="Screenshot 2026-12-08 110921" src="https://github.com/user-attachments/assets/da0a550d-d5de-4309-b535-8b60a56d84fe" />
+
+post
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/af33a669-2d74-4bcb-9107-785d1e6755a5" />
+
+get
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/69f749cd-60e0-4d23-810b-f97022766a6e" />
+
+get by ID
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e1053345-57e1-426f-941a-3ad701464f53" />
+
+put
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1c19b925-b843-4451-a804-1c10c602cc16" />
+
+delete
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d4522e3b-3a03-4cf2-a37b-ae5cd244f3aa" />
+
+
+
+VERCEL
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ed459474-7d6e-4bbb-a46a-493169635f3e" />
